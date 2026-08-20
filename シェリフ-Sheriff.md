@@ -1,1 +1,1 @@
-![](url)
+![](https://github.com/midnight-coffie/TeU-intros-images/blob/main/TempRoleImages/Sheriff.png)
