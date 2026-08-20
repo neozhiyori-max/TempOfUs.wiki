@@ -1,5 +1,6 @@
-クルー陣営
 ![](https://github.com/midnight-coffie/TeU-intros-images/blob/main/TempRoleImages/Sheriff.png)
+
+陣営:クルーメイト
 
 人外をキル可能なクルーメイトです。
 
