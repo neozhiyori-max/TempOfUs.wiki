@@ -1,6 +1,7 @@
+クルー陣営
 ![](https://github.com/midnight-coffie/TeU-intros-images/blob/main/TempRoleImages/Sheriff.png)
 
-陣営:クルー陣営
+人外をキル可能なクルーメイトです。
 
 アクティブ能力:**キル**
 インポスターをキルできます。しかしながらクルー陣営の誰かをキルしようとすると、自身が死亡してしまいます。
