@@ -1,4 +1,4 @@
-![](https://github.com/midnight-coffie/TeU-intros-images/blob/main/TempRoleImages/Sheriff.png)
+![](https://github.com/neozhiyori-max/TempOfUs/blob/main/TempRoleImages/Sheriff.png)
 
 陣営:クルーメイト
 
