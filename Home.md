@@ -9,6 +9,9 @@
 * Youtube
   * PVなどの最新情報を公開するかも?
   * [Youtube](https://www.youtube.com/@TempOfUs%E5%85%AC%E5%BC%8F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB)
+* Discord
+  * バグ報告やお問い合わせはこちらから！
+  * [Discord](https://discord.gg/DahcVddpYb)
 ### 3.**開発者/スタッフなど**
 * てんぷら/neozhiyori-max
   * 基本この人が全部やってます。
