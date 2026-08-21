@@ -12,7 +12,7 @@
   * 基本この人が全部やってます。
   * [Github](https://github.com/neozhiyori-max)
   * [Discord](https://discord.com/users/1527537445418307626)
-* みどこふ/neozhiyori-max
+* みどこふ/midnight-coffie
   * Wiki作成者です。
   * [Github](https://github.com/midnight-coffie)
   * [Discord](https://discord.com/users/1507140213216907365)
