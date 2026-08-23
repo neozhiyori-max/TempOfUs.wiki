@@ -1,5 +1,10 @@
 ### **Welcome to the TempOfUs wiki!**
 
+# 当Wikiは移行しました。不完全、あるいは過去の情報が残っていても責任は取りません
+→移行先 : https://midnight-coffie.github.io/TeUWiki/index.html
+
+
+
 ![](https://github.com/neozhiyori-max/TempOfUs/blob/main/assets/tempofus_logo.png)
 
 ### 1.**Temp of us (TeU) とは**  
